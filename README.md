@@ -10,12 +10,6 @@
 
 </div>
 
-## 💊 Choose
-
-| 🔴 Red pill | 🔵 Blue pill |
-|:--|:--|
-| You stay in Wonderland and I show you how deep the backend goes: PHP, Laravel, queues, event-driven systems, payment and bank integrations, sensors talking over MQTT and LoRaWAN. | You wake up in your bed and believe whatever you want to believe. The frontend still gets built, with Vue and TypeScript, but the backend is where I live. |
-
 ## 🧠 Loaded programs
 
 **Languages**
