@@ -23,8 +23,7 @@
     </g>
     <rect width="1200" height="240" fill="url(#vig)"/>
     <g font-family="'Courier New', Courier, monospace" text-anchor="middle">
-      <text x="600" y="126.0" font-size="52" font-weight="700" fill="#c8ffd4" filter="url(#glow)" letter-spacing="6">YAD KAKO</text>
-      <text x="600" y="164.0" font-size="16" fill="#00ff41" letter-spacing="3">BACKEND ENGINEER</text>
+      <text x="600" y="138.0" font-size="52" font-weight="700" fill="#c8ffd4" filter="url(#glow)" letter-spacing="6">YAD KAKO</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="239" rx="18" fill="none" stroke="#00ff41" stroke-opacity="0.3"/>
