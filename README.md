@@ -10,7 +10,7 @@
 
 </div>
 
-## 🧠 Loaded programs
+## Loaded programs
 
 **Languages**
 
@@ -63,7 +63,7 @@
 ![S3](https://img.shields.io/badge/s3-000000?style=flat-square&logo=amazons3&logoColor=00ff41)
 ![Claude Code](https://img.shields.io/badge/ai_pair_programming-000000?style=flat-square&logo=anthropic&logoColor=00ff41)
 
-## 📡 Signal from the Matrix
+## Signal from the Matrix
 
 <div align="center">
 
@@ -74,7 +74,7 @@
 
 </div>
 
-### ⌨️ System log
+### System log
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
