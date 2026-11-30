@@ -1,149 +1,93 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Yad Kako, Senior Backend Engineer" src="assets/banner-light.svg" width="100%">
-</picture>
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yad--hoshyar-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yad-hoshyar)
-[![Email](https://img.shields.io/badge/Email-yad.hoshyar%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yad.hoshyar@gmail.com)
-[![Followers](https://img.shields.io/github/followers/ravensborn?label=Followers&style=flat-square&color=181717&logo=github)](https://github.com/ravensborn?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=ravensborn&style=flat-square&color=0e75b6&label=Profile+views)](https://github.com/ravensborn)
+<img src="assets/matrix-rain.svg" alt="Yad Kako" width="100%">
+
+[![Followers](https://img.shields.io/github/followers/ravensborn?label=followers&style=flat-square&color=000000&labelColor=000000&logo=github&logoColor=00ff41)](https://github.com/ravensborn?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=ravensborn&style=flat-square&color=00ff41&label=visitors)](https://github.com/ravensborn)
+[![LinkedIn](https://img.shields.io/badge/linkedin-000000?style=flat-square&logo=linkedin&logoColor=00ff41)](https://linkedin.com/in/yad-hoshyar)
+
+<img src="assets/console.svg" alt="operator console" width="100%">
 
 </div>
 
-I design, build and scale backend systems that have to stay up: telecom platforms with a million subscribers, bank-side payment integrations, notification pipelines, and IoT telemetry streams from sensors in the field. Six years in production, mostly PHP and Laravel, and I lead the teams that ship alongside me.
+## 💊 Choose
 
-Currently a Senior Software Engineer at **TimeNet** and a Master's student in Applied Informatics at **Vytautas Magnus University**, Lithuania.
+| 🔴 Red pill | 🔵 Blue pill |
+|:--|:--|
+| You stay in Wonderland and I show you how deep the backend goes: PHP, Laravel, queues, event-driven systems, payment and bank integrations, sensors talking over MQTT and LoRaWAN. | You wake up in your bed and believe whatever you want to believe. The frontend still gets built, with Vue and TypeScript, but the backend is where I live. |
 
-## Now
+## 🧠 Loaded programs
 
-- 🧊 Building **Resard**, a real-time cold-chain monitoring backend ingesting temperature and GPS telemetry from 100+ truck-mounted sensors
-- 🌊 Running the device-to-cloud pipeline of a government **flood early-warning system** for Erbil (LoRaWAN, MQTT, sirens and push alerts)
-- 🤖 Using AI coding agents daily for implementation, refactoring and test generation, with every line reviewed before merge
-- 🎓 Studying for a Master's in Computing, and learning Lithuanian
+**Languages**
 
-## Systems I have shipped
+<a href="https://www.php.net/"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" alt="PHP" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" /></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" /></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" /></a>
+<a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48" alt="Dart" /></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" alt="Bash" /></a>
 
-| System | What it does | Scale |
-|:--|:--|:--|
-| **Fastlink 4G / Newroz 4G** | Unified telecom backend: accounts, billing, recharges, serving the mobile app and five portals | 1M+ subscribers |
-| **E-Psule** | Government electricity bill payments inside the FIB banking app | 1M+ residents |
-| **Bundle Services** | In-app purchase of telecom, internet, airline and government services via third-party providers | 500K monthly active users |
-| **Notification Manager** | Personalized scheduled notifications on Redis queues and Laravel Horizon, with delivery reporting | 20–30K sends per day |
-| **FIB Payment SDKs** | Merchant-facing payment integration SDKs and developer documentation | 10K merchants |
-| **FIB Hotdeals & Cashback** | REST APIs running promotions for merchants | 1,000+ merchants |
-| **Asiacell Transit** | Company ride requests and tracking, deployed on-premise. Led a team of five | 1,000+ employees |
-| **Masterly Courses** | Backend and DevOps for a courses platform, video on Cloudflare Stream, images on R2 | 12.5K students, 1M+ watch minutes/month |
-| **Zuu Delivery** | Delivery app backend, later refactored for reliability | 8K+ orders/month |
-| **CardsLoop** | Digital-card store backend and checkout | 5,000+ orders/month |
-| **Unimart Shop** | Laravel + Vue.js e-commerce features | 160K active users |
+**Frameworks**
 
-## Stack
+<a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="48" alt="Laravel" /></a>
+<a href="https://vuejs.org/"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="48" alt="Vue" /></a>
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" /></a>
+<a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" alt="Flutter" /></a>
+<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind" /></a>
 
-**Core**
-![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-ff2d20?style=flat-square&logo=laravel&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4fc08d?style=flat-square&logo=vuedotjs&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479a1?style=flat-square&logo=postgresql&logoColor=white)
+**Data and queues**
 
-**Architecture**
-![Modular monoliths](https://img.shields.io/badge/Modular_monoliths-2f363d?style=flat-square)
-![Event-driven](https://img.shields.io/badge/Event--driven-2f363d?style=flat-square)
-![Microservices](https://img.shields.io/badge/Microservices-2f363d?style=flat-square)
-![Queue-based async](https://img.shields.io/badge/Queue--based_async-2f363d?style=flat-square)
-
-**APIs, integrations and security**
-![REST](https://img.shields.io/badge/REST-2f363d?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6ba539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-2f363d?style=flat-square)
-![Webhooks](https://img.shields.io/badge/Webhooks-2f363d?style=flat-square)
-![Payments & banking](https://img.shields.io/badge/Payments_%26_banking-2f363d?style=flat-square)
-![SDK design](https://img.shields.io/badge/SDK_design-2f363d?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-2f363d?style=flat-square)
-![Keycloak](https://img.shields.io/badge/Keycloak-4d4d4d?style=flat-square&logo=keycloak&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-2f363d?style=flat-square)
-
-**Data and performance**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white)
-![Laravel Horizon](https://img.shields.io/badge/Laravel_Horizon-ff2d20?style=flat-square&logo=laravel&logoColor=white)
-![Query optimization](https://img.shields.io/badge/Query_optimization-2f363d?style=flat-square)
-![Caching](https://img.shields.io/badge/Caching-2f363d?style=flat-square)
-![Profiling](https://img.shields.io/badge/Profiling-2f363d?style=flat-square)
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL" /></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" alt="MySQL" /></a>
+<a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" alt="Redis" /></a>
+<a href="https://www.rabbitmq.com/"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" width="48" alt="RabbitMQ" /></a>
 
 **Infrastructure**
-![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-fcc624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-fc6d26?style=flat-square&logo=gitlab&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Stream_%2F_R2-f38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569a31?style=flat-square&logo=amazons3&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-c72e49?style=flat-square&logo=minio&logoColor=white)
-![Load balancing](https://img.shields.io/badge/Load_balancing-2f363d?style=flat-square)
 
-**IoT and protocols**
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![LoRaWAN](https://img.shields.io/badge/LoRaWAN-2f363d?style=flat-square)
-![The Things Network](https://img.shields.io/badge/The_Things_Network-2f363d?style=flat-square)
-![Teltonika](https://img.shields.io/badge/Teltonika_devices-2f363d?style=flat-square)
-![TCP](https://img.shields.io/badge/TCP-2f363d?style=flat-square)
-![RS485](https://img.shields.io/badge/RS485-2f363d?style=flat-square)
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" /></a>
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" /></a>
+<a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" alt="Nginx" /></a>
+<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" alt="GitHub Actions" /></a>
+<a href="https://about.gitlab.com/"><img src="https://skillicons.dev/icons?i=gitlab&theme=dark" width="48" alt="GitLab CI" /></a>
+<a href="https://www.cloudflare.com/"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="48" alt="Cloudflare" /></a>
+<a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" alt="AWS" /></a>
+<a href="https://sentry.io/"><img src="https://skillicons.dev/icons?i=sentry&theme=dark" width="48" alt="Sentry" /></a>
 
-**Testing and quality**
-![PHPUnit](https://img.shields.io/badge/PHPUnit-3c9cd7?style=flat-square)
-![Pest](https://img.shields.io/badge/Pest-f6c324?style=flat-square&logo=pestphp&logoColor=black)
-![Sentry](https://img.shields.io/badge/Sentry-362d59?style=flat-square&logo=sentry&logoColor=white)
-![Code review](https://img.shields.io/badge/Code_review-2f363d?style=flat-square)
-![AI-assisted engineering](https://img.shields.io/badge/AI--assisted_engineering-2f363d?style=flat-square)
+**Also running in the background**
 
-## Activity
+![Laravel Horizon](https://img.shields.io/badge/laravel_horizon-000000?style=flat-square&logo=laravel&logoColor=00ff41)
+![Pest](https://img.shields.io/badge/pest-000000?style=flat-square&logo=pestphp&logoColor=00ff41)
+![PHPUnit](https://img.shields.io/badge/phpunit-000000?style=flat-square&logo=php&logoColor=00ff41)
+![OpenAPI](https://img.shields.io/badge/openapi-000000?style=flat-square&logo=openapiinitiative&logoColor=00ff41)
+![WebSockets](https://img.shields.io/badge/websockets-000000?style=flat-square&logo=socketdotio&logoColor=00ff41)
+![OAuth 2.0](https://img.shields.io/badge/oauth_2.0-000000?style=flat-square&logo=auth0&logoColor=00ff41)
+![JWT](https://img.shields.io/badge/jwt-000000?style=flat-square&logo=jsonwebtokens&logoColor=00ff41)
+![Keycloak](https://img.shields.io/badge/keycloak-000000?style=flat-square&logo=keycloak&logoColor=00ff41)
+![MQTT](https://img.shields.io/badge/mqtt-000000?style=flat-square&logo=mqtt&logoColor=00ff41)
+![LoRaWAN](https://img.shields.io/badge/lorawan-000000?style=flat-square&logo=thethingsnetwork&logoColor=00ff41)
+![MinIO](https://img.shields.io/badge/minio-000000?style=flat-square&logo=minio&logoColor=00ff41)
+![S3](https://img.shields.io/badge/s3-000000?style=flat-square&logo=amazons3&logoColor=00ff41)
+![Claude Code](https://img.shields.io/badge/ai_pair_programming-000000?style=flat-square&logo=anthropic&logoColor=00ff41)
+
+## 📡 Signal from the Matrix
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ravensborn&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9">
-  <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=ravensborn&show_icons=true&include_all_commits=true&hide_border=true&theme=default&bg_color=ffffff&title_color=0969da&icon_color=1a7f37&text_color=1f2328">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ravensborn&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e">
-  <img alt="Contribution streak" height="165" src="https://streak-stats.demolab.com/?user=ravensborn&hide_border=true&background=ffffff&ring=0969da&fire=1a7f37&currStreakLabel=0969da&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=59636e">
-</picture>
+<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ravensborn&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=c8ffd4&ring_color=00ff41">
+<img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ravensborn&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c8ffd4&currStreakNum=ffffff&sideNums=ffffff&dates=5bd97a&stroke=003b00">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravensborn/ravensborn/output/github-snake-dark.svg">
-  <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/ravensborn/ravensborn/output/github-snake.svg">
-</picture>
+<img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/ravensborn/ravensborn/output/github-snake-dark.svg">
 
 </div>
 
-### Recent activity
+### ⌨️ System log
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<sub>Auto-updated every 6 hours by a GitHub Action.<!--LAST_UPDATED--></sub>
-
-## Timeline
-
-| When | Role | Focus |
-|:--|:--|:--|
-| **2026 – now** | Senior Software Engineer, **TimeNet** (remote) | Cold-chain telemetry, flood early-warning, ride management. Leading dashboard and mobile teams |
-| **2023 – 2026** | Backend Software Engineer, **Tailored Applications**, Erbil | Telecom backend for 1M+ subscribers, FIB banking integrations, notification and bundle services |
-| **2021 – 2023** | Full Stack Software Engineer, **UMG Global**, Erbil | CardsLoop, Unimart Shop, Unimart Academy, Keycloak SSO across five apps |
-| **2020 – 2021** | Full Stack Software Engineer, **Glitter Event**, Erbil | Booking, scheduling, vendor management and reporting dashboards |
-| **2026 – now** | MSc Computing, Applied Informatics | Vytautas Magnus University, Lithuania |
-| **2021** | BSc Information System Engineering | Erbil Polytechnic University |
-
-## Beyond the terminal
-
-Kurdish (native) · English (proficient) · Arabic (advanced) · Lithuanian (learning)
+<sub>Trace refreshed every 6 hours by an agent of the system.<!--LAST_UPDATED--></sub>
 
 <div align="center">
-<sub>Open to interesting backend, distributed-systems and IoT problems. The fastest way to reach me is <a href="https://linkedin.com/in/yad-hoshyar">LinkedIn</a>.</sub>
+<br>
+<sub><i>"I can only show you the door. You're the one that has to walk through it."</i></sub>
 </div>
