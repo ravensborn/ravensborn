@@ -64,8 +64,8 @@
 
 <table>
   <tr>
-    <td><img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ravensborn&show_icons=true&hide_border=true&bg_color=0b1220&title_color=58a6ff&icon_color=58a6ff&text_color=e6f1ff&ring_color=58a6ff"></td>
-    <td><img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ravensborn&hide_border=true&background=0b1220&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=e6f1ff&currStreakNum=ffffff&sideNums=ffffff&dates=79c0ff&stroke=1f3a66"></td>
+    <td><img alt="GitHub stats" src="https://raw.githubusercontent.com/ravensborn/ravensborn/output/stats.svg"></td>
+    <td><img alt="Contribution streak" src="https://raw.githubusercontent.com/ravensborn/ravensborn/output/streak.svg"></td>
   </tr>
 </table>
 
