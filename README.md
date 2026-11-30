@@ -61,21 +61,10 @@
 
 </div>
 
-### System log
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-<sub>Trace refreshed every 6 hours by an agent of the system.<!--LAST_UPDATED--></sub>
-
-<br>
-
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/ravensborn?label=followers&style=flat-square&color=000000&labelColor=000000&logo=github&logoColor=00ff41)](https://github.com/ravensborn?tab=followers)
 [![Profile views](https://komarev.com/ghpvc/?username=ravensborn&style=flat-square&color=00ff41&label=visitors)](https://github.com/ravensborn)
 [![LinkedIn](https://img.shields.io/badge/linkedin-000000?style=flat-square&logo=linkedin&logoColor=00ff41)](https://linkedin.com/in/yad-hoshyar)
-
-<sub><i>"I can only show you the door. You're the one that has to walk through it."</i></sub>
 
 </div>
