@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#30363d" stroke-width="0.6"/>
+    </pattern>
+    <clipPath id="chartClip"><rect x="640" y="40" width="520" height="240"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.7"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="none" stroke="#30363d"/>
+
+  <!-- telemetry chart -->
+  <g clip-path="url(#chartClip)">
+    <path d="M640 230 L690 210 L730 222 L770 170 L810 185 L850 140 L890 160 L930 110 L970 130 L1010 90 L1050 118 L1090 70 L1130 95 L1160 60 L1160 280 L640 280 Z" fill="url(#fill)">
+      <animate attributeName="opacity" values="0;0;1" dur="3s" fill="freeze"/>
+    </path>
+    <path d="M640 230 L690 210 L730 222 L770 170 L810 185 L850 140 L890 160 L930 110 L970 130 L1010 90 L1050 118 L1090 70 L1130 95 L1160 60" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="700" stroke-dashoffset="700">
+      <animate attributeName="stroke-dashoffset" from="700" to="0" dur="2.6s" fill="freeze"/>
+    </path>
+    <circle cx="1160" cy="60" r="5" fill="#3fb950">
+      <animate attributeName="opacity" values="0;0;1" dur="2.6s" fill="freeze"/>
+    </circle>
+    <circle cx="1160" cy="60" r="5" fill="none" stroke="#3fb950" stroke-width="2">
+      <animate attributeName="r" values="5;16" dur="1.6s" begin="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="1.6s" begin="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- chart labels -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8b949e">
+    <text x="640" y="56">throughput</text>
+    <text x="1160" y="298" text-anchor="end">uptime 99.9%</text>
+  </g>
+
+  <!-- status pill -->
+  <g transform="translate(48 44)">
+    <rect width="150" height="26" rx="13" fill="#0d1117" stroke="#238636"/>
+    <circle cx="16" cy="13" r="4" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3fb950">status: shipping</text>
+  </g>
+
+  <!-- name and title -->
+  <text x="48" y="138" font-size="64" font-weight="800" fill="#e6edf3" letter-spacing="-1.5">Yad Kako</text>
+  <text x="48" y="178" font-size="22" font-weight="500" fill="#8b949e">Senior Backend Engineer</text>
+
+  <!-- rotating focus line -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#58a6ff">
+    <text x="48" y="228" fill="#8b949e">$</text>
+    <g>
+      <text x="66" y="228" opacity="0">building high-traffic Laravel backends
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="3.2s" begin="0s;t4.end"/>
+      </text>
+      <text x="66" y="228" opacity="0">integrating banks, payments and telecom APIs
+        <animate id="t2" attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="3.2s" begin="3.2s;t1.end"/>
+      </text>
+      <text x="66" y="228" opacity="0">ingesting IoT telemetry over MQTT and LoRaWAN
+        <animate id="t3" attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="3.2s" begin="6.4s;t2.end"/>
+      </text>
+      <text x="66" y="228" opacity="0">designing event-driven, modular systems
+        <animate id="t4" attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="3.2s" begin="9.6s;t3.end"/>
+      </text>
+      <animate id="t1" attributeName="opacity" values="1;1" dur="3.2s" begin="t4.end"/>
+    </g>
+    <rect x="48" y="240" width="9" height="3" fill="#58a6ff">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- footer facts -->
+  <g font-size="13" fill="#8b949e" transform="translate(48 282)">
+    <text x="0" y="0">Kaunas, Lithuania</text>
+    <text x="150" y="0">·</text>
+    <text x="166" y="0">PHP · Laravel · PostgreSQL · Redis · Docker</text>
+    <text x="466" y="0">·</text>
+    <text x="482" y="0">6+ years in production</text>
+  </g>
+</svg>
