@@ -64,8 +64,8 @@
 
 <table>
   <tr>
-    <td><img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ravensborn&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=c8ffd4&ring_color=00ff41"></td>
-    <td><img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ravensborn&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c8ffd4&currStreakNum=ffffff&sideNums=ffffff&dates=5bd97a&stroke=003b00"></td>
+    <td><img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ravensborn&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0b1220&title_color=58a6ff&icon_color=58a6ff&text_color=e6f1ff&ring_color=58a6ff"></td>
+    <td><img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=ravensborn&hide_border=true&background=0b1220&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=e6f1ff&currStreakNum=ffffff&sideNums=ffffff&dates=79c0ff&stroke=1f3a66"></td>
   </tr>
 </table>
 
@@ -75,8 +75,8 @@
 
 <div align="center">
 
-[![Followers](https://img.shields.io/github/followers/ravensborn?label=followers&style=flat-square&color=000000&labelColor=000000&logo=github&logoColor=00ff41)](https://github.com/ravensborn?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=ravensborn&style=flat-square&color=00ff41&label=visitors)](https://github.com/ravensborn)
-[![LinkedIn](https://img.shields.io/badge/linkedin-000000?style=flat-square&logo=linkedin&logoColor=00ff41)](https://linkedin.com/in/yad-hoshyar)
+[![Followers](https://img.shields.io/github/followers/ravensborn?label=followers&style=flat-square&color=0b1220&labelColor=0b1220&logo=github&logoColor=58a6ff)](https://github.com/ravensborn?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=ravensborn&style=flat-square&color=58a6ff&label=visitors)](https://github.com/ravensborn)
+[![LinkedIn](https://img.shields.io/badge/linkedin-0b1220?style=flat-square&logo=linkedin&logoColor=58a6ff)](https://linkedin.com/in/yad-hoshyar)
 
 </div>
