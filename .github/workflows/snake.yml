@@ -16,7 +16,7 @@ jobs:
         with:
           github_user_name: ravensborn
           outputs: |
-            dist/github-snake-dark.svg?color_snake=#00ff41&color_dots=#0a0f0a,#003b00,#007a1a,#00b326,#00ff41
+            dist/github-snake-dark.svg?color_snake=#58a6ff&color_dots=#0b1220,#1f3a66,#2f5fa3,#4a86d9,#79c0ff
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
