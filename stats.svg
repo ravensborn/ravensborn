@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="495" height="195" rx="10" fill="#0b1220" stroke="#1f3a66"/>
+  <text x="25" y="36" font-size="18" font-weight="600" fill="#58a6ff">Yad's GitHub stats</text>
+  <g font-size="14" fill="#e6f1ff">
+    
+    <text x="25" y="64" font-weight="600">Total commits:</text>
+    <text x="320" y="64" text-anchor="end" font-weight="700">4,246</text>
+    <text x="25" y="85" font-weight="600">Contributions (all time):</text>
+    <text x="320" y="85" text-anchor="end" font-weight="700">4,585</text>
+    <text x="25" y="106" font-weight="600">Pull requests:</text>
+    <text x="320" y="106" text-anchor="end" font-weight="700">156</text>
+    <text x="25" y="127" font-weight="600">Issues:</text>
+    <text x="320" y="127" text-anchor="end" font-weight="700">10</text>
+    <text x="25" y="148" font-weight="600">Code reviews:</text>
+    <text x="320" y="148" text-anchor="end" font-weight="700">79</text>
+    <text x="25" y="169" font-weight="600">Repos contributed to (last year):</text>
+    <text x="320" y="169" text-anchor="end" font-weight="700">64</text>
+  </g>
+  <circle cx="410" cy="100" r="40" fill="none" stroke="#1f3a66" stroke-width="7"/>
+  <circle cx="410" cy="100" r="40" fill="none" stroke="#58a6ff" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="251.32741228718345" stroke-dashoffset="0" transform="rotate(-90 410 100)">
+    <animate attributeName="stroke-dashoffset" from="251.32741228718345" to="0" dur="1.2s" fill="freeze"/>
+  </circle>
+  <text x="410" y="102" text-anchor="middle" font-size="18" font-weight="700" fill="#e6f1ff">2,334</text>
+  <text x="410" y="117" text-anchor="middle" font-size="9" fill="#8b9bb4">last 365 days</text>
+  <text x="481" y="185" text-anchor="end" font-size="9" fill="#8b9bb4">includes private contributions</text>
+</svg>
